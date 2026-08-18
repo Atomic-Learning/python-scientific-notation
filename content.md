@@ -1,4 +1,6 @@
-In Python, we can define numbers in scientific notation using the letter 'e' or 'E' to represent the exponent. For example, the number $1.23 \times 10^{4}$ can be written as `1.23e4`{.python} in Python. Numbers created in this way are floats, and can be used in calculations just like any other float:
+In Python, we can define numbers in scientific notation using the letter `e` or `E` to represent the exponent. Either is fine and both work the same, although using the lowercase `e` is more common.
+
+ For example, the number $1.23 \times 10^{4}$ can be written as `1.23e4`{.python} in Python. Numbers created in this way are floats, and can be used in calculations just like any other float:
 
 ```py-cell
 x = 1.23e4
