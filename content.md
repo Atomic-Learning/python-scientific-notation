@@ -9,3 +9,5 @@ print(y)
 
 print(x + y)
 ```
+
+This notation is a compact and readable way to represent larger or smaller numbers in Python, as the magnitude of the number is immediately clear from the exponent.
