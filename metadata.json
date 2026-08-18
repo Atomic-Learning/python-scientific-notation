@@ -1,22 +1,18 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Python: Scientific Notation",
+    "slug": "python-scientific-notation",
+    "description": "How to define large and small numbers efficiently in Python using scientific notation.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "python"
     ],
-    "duration": 0,
+    "duration": 1,
     "prerequisites": [
-        "",
-        ""
+        "scientific-notation-numbers",
+        "programming-integers-and-floats"
     ],
     "related": [
-        "",
-        ""
     ]
 }
