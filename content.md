@@ -13,3 +13,12 @@ print(x + y)
 ```
 
 This notation is a compact and readable way to represent larger or smaller numbers in Python, as the magnitude of the number is immediately clear from the exponent.
+
+# Outputs
+
+If a number is particularly small, Python may automatically display it in scientific notation as well. For example:
+
+```py-cell
+z = 1.23e-10
+print(z)
+```
