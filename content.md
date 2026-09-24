@@ -1,4 +1,4 @@
-In Python, we can define numbers in scientific notation using the letter `e` or `E` to represent the exponent. Either is fine and both work the same, although using the lowercase `e` is more common.
+In Python, we can define floats in scientific notation using the letter `e` or `E` to represent the exponent. Either is fine and both work the same, although using the lowercase `e` is more common.
 
  For example, the number $1.23 \times 10^{4}$ can be written as `1.23e4`{.python} in Python. Numbers created in this way are floats, and can be used in calculations just like any other float:
 
@@ -16,9 +16,9 @@ This notation is a compact and readable way to represent larger or smaller numbe
 
 # Outputs
 
-If a number is particularly small, Python may automatically display it in scientific notation as well. For example:
+If a float is particularly small, Python may automatically display it in scientific notation as well. For example:
 
 ```py-cell
-z = 1.23e-10
+z = 0.00000000000000123
 print(z)
 ```
